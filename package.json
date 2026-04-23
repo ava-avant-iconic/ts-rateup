@@ -1,0 +1,38 @@
+{
+  "name": "ts-rateup",
+  "version": "1.0.0",
+  "description": "Zero-dep TypeScript library for computing rate-of-change metrics: moving averages, rolling rates, slope detection, and per-interval normalization for monitoring & analytics",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "rate-of-change",
+    "moving-average",
+    "rolling-rate",
+    "slope",
+    "analytics",
+    "monitoring",
+    "timeseries",
+    "typescript"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-rateup.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
